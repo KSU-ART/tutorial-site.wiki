@@ -1,4 +1,4 @@
-### HackerRank Assignment 1:
+### HackerRank Project 1:
 1. Log into HackerRank and complete [this challenge](https://www.hackerrank.com/challenges/priyanka-and-toys/problem).
 
 2. Upload your code:
