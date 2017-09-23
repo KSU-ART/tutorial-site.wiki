@@ -10,6 +10,4 @@
 
 3. Post the url to your repository in the intro_group slack channel.
 
-**Please finish this assignment before the next meeting.**
-
 **If you have any questions, direct-message me on slack. - shadySource (alec)**
