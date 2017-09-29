@@ -50,4 +50,4 @@ cap.release()
 cv2.destroyAllWindows()
 
 ```
-( to run it from the terminal: ```python test.py```
+( to run it from the terminal: ```python test.py```)
