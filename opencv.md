@@ -9,8 +9,12 @@ cd ~/Downloads/
 sudo bash <minicondafile.sh>
 <go through setup>
 <yes you want to add to path>
+chmod -R 666 ~/miniconda2
 ```
 
-## install OpenCV
+
+## Install OpenCV
 1. Open the terminal
 2. ```conda install -c menpo opencv```
+
+## A simple OpenCV program (for reference)
