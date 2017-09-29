@@ -26,3 +26,9 @@ A repository -or repo- is a personalized website that you can upload your code t
     ```git clone <https://github.com/username/reponame.git>```
 
 3. to be continued...
+#### upload your changes
+1. ```git status```
+2. ```git add <changed files>```
+3. ```git status``` (the desired changes to upload should be green)
+4. ```git commit -m "<what changes you made>"```
+5. ```git push```
