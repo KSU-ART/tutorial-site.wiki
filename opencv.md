@@ -9,7 +9,7 @@ cd ~/Downloads/
 sudo bash <minicondafile.sh>
 <go through setup>
 <yes you want to add to path>
-chmod -R 777 ~/miniconda2
+chmod 777 -R ~/miniconda2
 ```
 
 ## Install OpenCV
