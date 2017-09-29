@@ -20,7 +20,7 @@ A repository -or repo- is a personalized website that you can upload your code t
 
 #### make changes to a repo
 1. make sure you have write access to the repo.
-    1. if it is your repo, you have access
+    1. (if it is your repo, you have access)
 2. clone the repo: (without the <>. <> just means change it to the one you want.)
 
     ```git clone <https://github.com/username/reponame.git>```
