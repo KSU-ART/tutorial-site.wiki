@@ -9,7 +9,7 @@ cd ~/Downloads/
 sudo bash <minicondafile.sh>
 <go through setup>
 <yes you want to add to path>
-chmod -R 666 ~/miniconda2
+chmod -R 775 ~/miniconda2
 ```
 
 
