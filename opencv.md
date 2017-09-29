@@ -9,12 +9,22 @@ cd ~/Downloads/
 sudo bash <minicondafile.sh>
 <go through setup>
 <yes you want to add to path>
-chmod -R 775 ~/miniconda2
+chmod -R 777 ~/miniconda2
 ```
-
 
 ## Install OpenCV
 1. Open the terminal
 2. ```conda install -c menpo opencv```
+3. Install numpy: ```conda install -c anaconda numpy```
 
 ## A simple OpenCV program (for reference)
+**test.py**
+```python
+import cv2
+
+print(cv2.__version__)
+
+cap = cv2.VideoCapture(0)
+
+```
+( to run it from the terminal: ```python test.py```
