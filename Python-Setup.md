@@ -11,6 +11,6 @@
     ```
     cd ~/Downloads/
     sudo bash <conda installer.sh>
-    <go through setup>
-    <yes you want to add to path>
+    *go through setup*
+    *yes you want to add to PATH*
     ```
