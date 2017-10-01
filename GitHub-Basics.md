@@ -1,4 +1,6 @@
 ## GitHub basics
+(In general, you should use the internet to discover how to do specific things. This is just a simple guide for how to do most things correctly)
+
 ### Starting Q&A
 * What is github?
 
@@ -46,3 +48,77 @@ A repository -or repo- is a personalized website that you can upload your code t
     1. ```sudo apt install git```
     2. ```git config --global user.name "<my_github_name>"```
     3. ```git config --global user.email "<my_github_email>"```
+
+# GitHub In-Depth Commands
+### Using branches
+Branches are copies of the repository that are used for developing specific features. 
+It allows different parts of a project to be developed without it disrupting the whole project.
+Branches are merged into the master branch once work on a specific feature is complete.
+
+To checkout an existing branch, go to a repo directory and run this command
+
+    git checkout <branch name>
+
+To create a new branch, run this command
+
+    git checkout -b <new branch name>
+
+To see what branch you are on, run this command
+
+    git branch
+
+To upload a new branch to GitHub, run this command from the new branch
+
+    git push
+
+### Using logs
+
+GitHub is a version control software. This means that it allows you to keep track of multiple versions of code and revert to previous versions in times of need. This allows you to undo any change by any contributor to a project.
+
+To see the list of changes made to a project's source code, run 
+
+    git log
+
+This displays a bunch of hash numbers for every commit and information about who made the commit and when the commit was made. To reset to a specific commit:
+
+    git reset <the commit's hash number>
+
+to undo changes made during a specific commit:
+
+    git revert <the commit's hash number>
+
+### See what GitHub is tracking
+Red stuff is untracked, green stuff is tracked. 
+
+    git status
+
+### Track changes to the code
+When you are satisfied with a change, begin track it with
+
+    git add <path/to/fileOrDirectory>
+
+Then, run
+
+    git status
+
+To check if your change is being tracked. Green files/directories are tracked, red code is untracked.
+
+### Commit changes to the code
+A commit contains a certain change, a message explaining the change, information about when the change occurred, and a unique ID. Please follow [this style guide](http://chris.beams.io/posts/git-commit/) when commiting changes to this repository. 
+It will make it easier for others to determine exactly what and why something was changed.
+
+To commit all tracked changes, run
+
+    git commit
+
+This will take you into a text editor. In the first line, make a header for the commit. If the change is complicated and requires more justification, go to a new line and elaborate there. After you are done, save the file.
+
+A commit takes all tracked code and pushes that code into the local repository "head" (the place you are working right now). To upload your changes to GitHub, first make sure your local environment is up to date with the remote(online version):
+
+    git fetch
+    git rebase origin/<branch>
+
+Then push your commit to the remote (online version) of the branch you are working on:
+
+    git push
+
