@@ -1,3 +1,3 @@
-Welcome to the tutorial-site wiki!
+:octocat: >>> Welcome to the tutorial-site wiki!
 
-Check out the links on the right to get started 😸 :octocat: 
+:octocat: >>> Check out the links on the right to get started 😸
