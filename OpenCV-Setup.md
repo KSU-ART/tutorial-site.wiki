@@ -18,8 +18,7 @@
 
 ## Install OpenCV
 1. Open the terminal
-2. terminal: ```conda install -c menpo opencv```
-3. terminal: ```conda install -c anaconda numpy```
+2. ```conda install -c menpo opencv```
 
 ## A simple OpenCV program (for reference)
 **test.py**
