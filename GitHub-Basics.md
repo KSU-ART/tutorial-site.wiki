@@ -32,7 +32,7 @@ A repository -or repo- is a personalized website that you can upload your code t
 2. ```git add <changed files>```
 3. ```git status``` (the desired changes to upload should be green)
 4. ```git commit -m "<what changes you made>"```
-    1. you need to [set your name and email](https://github.com/KSU-ART/tutorial-site/wiki/GitHub-Basics/_edit#set-up-github-on-a-new-computer) for this to work.
+    1. you need to [set your name and email](https://github.com/KSU-ART/tutorial-site/wiki/GitHub-Basics/_edit#set-up-github-on-a-new-computer) for this to work
 
 #### upload changes
 1. **save changes**
@@ -48,6 +48,11 @@ A repository -or repo- is a personalized website that you can upload your code t
     1. ```sudo apt install git```
     2. ```git config --global user.name "<my_github_name>"```
     3. ```git config --global user.email "<my_github_email>"```
+
+#### reset to an online repo version
+    1. Make sure you are OK with losing all offline changes you have made to the repo
+    2. ```git reset --hard origin/master```
+        1. If you want to reset a different branch, change ```master``` to the name of that branch
 
 # GitHub In-Depth Commands
 ### Using branches
