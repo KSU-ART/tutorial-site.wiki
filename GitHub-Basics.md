@@ -49,10 +49,10 @@ A repository -or repo- is a personalized website that you can upload your code t
     2. ```git config --global user.name "<my_github_name>"```
     3. ```git config --global user.email "<my_github_email>"```
 
-#### reset to an online repo version
-    1. Make sure you are OK with losing all offline changes you have made to the repo
-    2. ```git reset --hard origin/master```
-        1. If you want to reset a different branch, change ```master``` to the name of that branch
+#### reset a repo to the online version
+1. Make sure you are OK with losing all offline changes you have made to the repo
+2. ```git reset --hard origin/master```
+    1. If you want to reset a different branch, change ```master``` to the name of that branch
 
 # GitHub In-Depth Commands
 ### Using branches
