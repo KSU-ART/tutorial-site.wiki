@@ -2,7 +2,7 @@
 ### Starting Q&A
 * What is github?
 
-It is "the" website used to back-up and share code. It allows you to easily work on a single project from multiple computers and with other people. It also saves history and 'undo' any change.
+It is "the" website used to back-up and share code. It allows you to easily work on a single project from multiple computers and with other people. It also saves history and lets you 'undo' any change.
 
 * What is a repository?
 
@@ -30,7 +30,19 @@ A repository -or repo- is a personalized website that you can upload your code t
 2. ```git add <changed files>```
 3. ```git status``` (the desired changes to upload should be green)
 4. ```git commit -m "<what changes you made>"```
+    1. you need to [set your name and email](https://github.com/KSU-ART/tutorial-site/wiki/GitHub-Basics/_edit#set-up-github-on-a-new-computer) for this to work.
 
 #### upload changes
 1. **save changes**
 2. ```git push```
+
+#### set up github on a new computer
+1. On Windows:
+    1. Download the install kit from https://git-for-windows.github.io/
+    2. open powershell and run commands:
+        1. ```git config --global user.name "<my_github_name>"```
+        2. ```git config --global user.email "<my_github_email>"```
+2. On linux:
+    1. ```sudo apt install git```
+    2. ```git config --global user.name "<my_github_name>"```
+    3. ```git config --global user.email "<my_github_email>"```
