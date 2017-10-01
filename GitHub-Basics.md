@@ -18,17 +18,19 @@ A repository -or repo- is a personalized website that you can upload your code t
 6. add .gitignore for python
 7. add a liscense (MIT usually)
 
-#### make changes to a repo
-1. make sure you have write access to the repo.
-    1. (if it is your repo, you have access)
-2. clone the repo: (without the <>. <> just means change it to the one you want.)
+#### download a repo
+1. go to the folder you want to download it to
+    1. open powershell (windows) or the terminal (linux)
+    2. use ```cd``` to go to the folder you want
+1. ```git clone <https://github.com/username/reponame.git>```
+    1. (without the <>. <> just means change it to what you want.)
 
-    ```git clone <https://github.com/username/reponame.git>```
-
-3. to be continued...
-#### upload your changes
+#### save changes
 1. ```git status```
 2. ```git add <changed files>```
 3. ```git status``` (the desired changes to upload should be green)
 4. ```git commit -m "<what changes you made>"```
-5. ```git push```
+
+#### upload changes
+1. **save changes**
+2. ```git push```
