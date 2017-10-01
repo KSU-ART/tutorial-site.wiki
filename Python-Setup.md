@@ -10,7 +10,7 @@
     1. Linux set-up instructions:
     ```
     cd ~/Downloads/
-    sudo bash <minicondafile.sh>
+    sudo bash <conda installer.sh>
     <go through setup>
     <yes you want to add to path>
     ```
