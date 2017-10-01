@@ -2,7 +2,7 @@
 ### Starting Q&A
 * What is github?
 
-It is "the" website used to back-up and share code. It allows you to easily work on a single project from multiple computers and with other people. It also saves history and lets you 'undo' any change.
+It is "the" website used to back-up and share code. It allows you to easily work on a single project from multiple computers and with other people. It also saves the history of a project and lets you 'undo' any change.
 
 * What is a repository?
 
