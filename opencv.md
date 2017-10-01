@@ -2,15 +2,18 @@
 ## Install python on your computer:
 1. got to https://conda.io/miniconda.html
 2. download install for your os and python 2.7
-
-Linux setup instructions:
-```
-cd ~/Downloads/
-sudo bash <minicondafile.sh>
-<go through setup>
-<yes you want to add to path>
-sudo chmod 777 -R ~/miniconda2
-```
+    1. Windows set-up instructions:
+        1. Open the conda ```.exe```
+        2. Choose an installation location (default usually, only for your user)
+        3. **Click the checkbox that asks if you want to add to PATH**
+    1. Linux set-up instructions:
+    ```
+    cd ~/Downloads/
+    sudo bash <minicondafile.sh>
+    <go through setup>
+    <yes you want to add to path>
+    sudo chmod 777 -R ~/miniconda2
+    ```
 
 ## Install OpenCV
 1. Open the terminal
