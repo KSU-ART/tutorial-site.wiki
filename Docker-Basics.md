@@ -1,7 +1,5 @@
 # The Bare Minimum
-### If using ubuntu
-
-    echo "alias docker='sudo docker'" >> ~/.bash_aliases
+1. Follow setup instructions for your OS
 
 ### Start an interactive container for catkin-build
 
