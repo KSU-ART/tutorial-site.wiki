@@ -9,7 +9,7 @@
 ### Start an interactive container for catkin-build with a shared folder
 
     docker run -i -t \
-    -v <shared/folder/path>:/root/ros/catkin_ws/src \
+    -v "/c/Users/Documents:/root/Documents" \ # You can modify these directories; this is an example
     --name build0 ksuart/catkin-build:depends-ros /bin/bash
 
 ### Start an old container in interactive mode
