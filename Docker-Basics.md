@@ -1,4 +1,5 @@
 # The Bare Minimum
+### Installation
 1. Windows/MAC:
     https://www.docker.com/products/docker-toolbox
 2. Ubuntu:
