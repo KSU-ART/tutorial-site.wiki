@@ -1,6 +1,8 @@
 # The Bare Minimum
-1. Follow setup instructions for your OS
-
+1. Windows:
+    https://www.docker.com/products/docker-toolbox
+2. Linux:
+    sudo apt install docker.io
 ### Start an interactive container for catkin-build
 
     docker run -i -t \
