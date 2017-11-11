@@ -11,3 +11,9 @@
 3. Post the url to your repository in the intro_group slack channel.
 
 **If you have any questions, direct-message me on slack. - shadySource (alec)**
+
+### Docker Project 1
+1. Complete both ROS tutorials (under the ros tab on the wikipedia page)
+2. Modify the basic publisher/subscriber to do the following:
+   1. Have the publisher publish random numbers in the range 1-1000
+   2. Have the subscriber receive the published random numbers and print out an average of all the random numbers after receiving each message
