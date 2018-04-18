@@ -53,3 +53,6 @@ cv2.destroyAllWindows()
 
 ```
 ( to run it from the terminal: ```python test.py```)
+
+## An awesome object-tracking tutorial for OpenCV
+https://thecodacus.com/opencv-object-tracking-colour-detection-python/
